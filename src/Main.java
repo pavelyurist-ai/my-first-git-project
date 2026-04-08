@@ -9,8 +9,8 @@ public class Main
 {
     static void main()
     {
-        Dragon shiporez = new Dragon("Shiporez", 120);
-        Dragon gromel = new Dragon("Gromel", 360);
+        Dragon shiporez = new Dragon("Shiporez12", 120);
+        Dragon gromel = new Dragon("Gromel12", 360);
 
         System.out.println("Dragon " + shiporez.getName() + " has " + shiporez.getTooth() + " teeth");
         System.out.println("Dragon " + gromel.getName() + " has " + gromel.getTooth() + " teeth");
